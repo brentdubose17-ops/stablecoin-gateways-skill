@@ -1,6 +1,6 @@
 ---
 name: verify-before-you-pay
-description: "Look up sourced facts about a counterparty, merchant, company or crypto wallet before an agent pays it, using the Stablecoin Gateways x402 API (pay per call, no account), then verify the signed receipt and its Payment Justification Record (PJR) offline. Use before sending money or stablecoins to an unfamiliar business, domain or wallet, when building a payment or checkout flow for an agent, or when a receipt must be provable later. Returns evidence only: no score, rating or verdict."
+description: "Look up sourced facts about a counterparty, merchant, company or crypto wallet before an agent pays it, using the Stablecoin Gateways x402 API (pay per call, no account), then verify the signed receipt and its Payment Justification Record (PJR) offline. Use before sending money or stablecoins to an unfamiliar business, domain or wallet, when building a payment or checkout flow for an agent, or when a receipt must be provable later. Returns evidence only: no score or rating."
 license: MIT
 compatibility: "Any agent that can make HTTPS requests. Paid calls need an x402 v2 client and a wallet holding USDC on Base, or XRP or RLUSD on the XRP Ledger. Offline receipt checks use verify-pjr (Node.js 18.17 or newer)."
 metadata:
@@ -16,7 +16,7 @@ metadata:
 
 Use this skill when an agent is about to send money or stablecoins to a company, merchant, vendor or crypto wallet and wants sourced facts about that counterparty first, plus a receipt it can prove later.
 
-It calls **Stablecoin Gateways** (`https://api.stablecoingateways.com`), a pay-per-call data API for agents. Every paid answer is **evidence only**: what named public sources showed, when, and with what limits. It has no score, rating, verdict or recommendation, and it is not a compliance, KYB or AML determination.
+It calls **Stablecoin Gateways** (`https://api.stablecoingateways.com`), a pay-per-call data API for agents. Every paid answer is **evidence only**: what named public sources showed, when, and with what limits. It has no score, rating or recommendation, and it is not a compliance, KYB or AML determination.
 
 Base URL: `https://api.stablecoingateways.com`
 

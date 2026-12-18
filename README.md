@@ -29,7 +29,7 @@ Or copy `skills/verify-before-you-pay/SKILL.md` into your agent's skills directo
 - 14 paid endpoints, $0.001 to $0.01 per call: OFAC wallet-address lookups, OFAC/EU/UK sanctions name screens, counterparty and merchant checks, LEI, SEC, domain facts, FX, recalls, business days and more.
 - Payment per call over x402 v2 in USDC on Base, or XRP or RLUSD on the XRP Ledger (`/v1/lei` also accepts USDC on Incentiv). No account or API key.
 - Every paid response carries a provenance block and an Ed25519-signed receipt in a public Merkle log. Free verification routes include `/v1/log/sth`, `/v1/sanctions/snapshot`, `/v1/log/witness` and `POST /v1/verify-receipt`.
-- Evidence only: named sources, retrieval times and limits. No score, rating or verdict, and not a compliance determination.
+- Evidence only: named sources, retrieval times and limits. No score or rating, and not a compliance determination.
 
 ## Layout
 
